@@ -1,0 +1,189 @@
+{
+  "biblioteca": {
+    "nombre": "Biblioteca Municipal Ausiàs March",
+    "fundacion": 1987,
+    "direccion": {
+      "calle": "Calle Cronista Carreres 12",
+      "ciudad": "Valencia",
+      "codigoPostal": "46003",
+      "coordenadas": {
+        "lat": 39.4702,
+        "lng": -0.3768
+      }
+    },
+    "configuracion": {
+      "horarioApertura": "09:00",
+      "horarioCierre": "21:00",
+      "diasPrestamo": 15,
+      "abiertaFestivos": false
+    },
+    "bibliotecarios": [
+      {
+        "id": 1,
+        "nombre": "Elena Marín",
+        "seccion": "Sala infantil",
+        "numeroEmpleado": "B-1001",
+        "turnos": ["lunes", "martes", "jueves"],
+        "contacto": {
+          "email": "elena.marin@biblioval.es",
+          "telefono": "+34 600 101 202"
+        }
+      },
+      {
+        "id": 2,
+        "nombre": "Raúl Ortega",
+        "seccion": "Hemeroteca",
+        "numeroEmpleado": "B-1002",
+        "turnos": ["miercoles", "viernes"],
+        "contacto": {
+          "email": "raul.ortega@biblioval.es",
+          "telefono": "+34 600 303 404"
+        }
+      },
+      {
+        "id": 3,
+        "nombre": "Nuria Campos",
+        "seccion": "Archivo local",
+        "numeroEmpleado": "B-1003",
+        "turnos": ["martes", "viernes"],
+        "contacto": {
+          "email": "nuria.campos@biblioval.es",
+          "telefono": "+34 600 505 606"
+        }
+      }
+    ],
+    "socios": [
+      {
+        "id": 1,
+        "nombre": "Lucía Ferrer",
+        "fechaNacimiento": "1990-04-18",
+        "carnet": {
+          "tipo": "Adulto",
+          "numero": "SOC-5521"
+        },
+        "intereses": ["novela", "historia"],
+        "historial": [
+          {
+            "fecha": "2026-03-10",
+            "genero": "Novela",
+            "libro": {
+              "titulo": "Mar de Tinta",
+              "autor": "Ana Beltrán",
+              "paginas": 320
+            }
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "nombre": "Marcos Beltrán",
+        "fechaNacimiento": "1958-12-02",
+        "carnet": {
+          "tipo": "Senior",
+          "numero": "SOC-3310"
+        },
+        "intereses": [],
+        "historial": [
+          {
+            "fecha": "2026-01-22",
+            "genero": "Historia",
+            "libro": {
+              "titulo": "Caminos de Sal",
+              "autor": "Pablo Alcover",
+              "paginas": 496
+            }
+          },
+          {
+            "fecha": "2026-06-05",
+            "genero": "Ensayo",
+            "libro": {
+              "titulo": "El peso de las palabras",
+              "autor": "Irene Llopis",
+              "paginas": 448
+            }
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "nombre": "Hugo Serra",
+        "fechaNacimiento": "2012-09-30",
+        "carnet": null,
+        "intereses": ["cómics"],
+        "historial": [
+          {
+            "fecha": "2026-09-14",
+            "genero": "Cómic",
+            "libro": {
+              "titulo": "Los Tres Detectives",
+              "autor": "Marta Vidal",
+              "paginas": 48
+            }
+          }
+        ]
+      }
+    ],
+    "prestamos": [
+      {
+        "id": 1,
+        "socioId": 1,
+        "bibliotecarioId": 1,
+        "fecha": "2026-10-13T09:30:00",
+        "devuelto": true,
+        "notas": "Primera renovación"
+      },
+      {
+        "id": 2,
+        "socioId": 2,
+        "bibliotecarioId": 2,
+        "fecha": "2026-10-14T11:00:00",
+        "devuelto": true,
+        "notas": null
+      },
+      {
+        "id": 3,
+        "socioId": 3,
+        "bibliotecarioId": 3,
+        "fecha": "2026-10-16T17:15:00",
+        "devuelto": false,
+        "notas": "Pendiente de devolver"
+      },
+      {
+        "id": 4,
+        "socioId": 2,
+        "bibliotecarioId": 1,
+        "fecha": "2026-10-15T12:00:00",
+        "devuelto": true,
+        "notas": null
+      },
+      {
+        "id": 5,
+        "socioId": 1,
+        "bibliotecarioId": 2,
+        "fecha": "2026-10-21T10:45:00",
+        "devuelto": false,
+        "notas": "Reserva de novedad"
+      }
+    ]
+  },
+  "respuestas": {
+    "rutaDato": "biblioteca.socios[1].historial[0].libro.titulo",
+    "comoFiltrar": "Recorrer el array prestamos y conservar los objetos cuyo bibliotecarioId coincida con el id del bibliotecario elegido.",
+    "sinDocumento": [3],
+    "erroresDetectados": [
+      "La clave id no lleva comillas dobles.",
+      "El valor de socioId es texto (\"3\") y debe ser el numero 3.",
+      "La clave bibliotecarioId esta escrita con comillas simples y debe usar comillas dobles.",
+      "El booleano False esta escrito con mayuscula y debe ser false.",
+      "Hay una coma final despues de la ultima propiedad notas."
+    ],
+    "registroCorregido": {
+      "id": 6,
+      "socioId": 3,
+      "bibliotecarioId": 1,
+      "fecha": "2026-10-22T10:00:00",
+      "devuelto": false,
+      "notas": "Renovacion solicitada"
+    }
+  }
+}

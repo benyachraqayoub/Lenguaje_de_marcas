@@ -5,6 +5,10 @@
 ![Contenidos](https://img.shields.io/badge/Temario-HTML5_%7C_XML_%7C_XSD_%7C_XPath_%7C_JSON-6d28d9?style=flat-square)
 ![Modelos](https://img.shields.io/badge/Simulacros-4_Modelos_Progresivos_(A--D)-c2410c?style=flat-square)
 
+## 📄 Documentos del examen
+
+- [📘 Examen tipo](./EXAMEN_TIPO.pdf)
+
 Apartado de repaso y simulacros dentro del repositorio de **Lenguajes de marcas y sistemas de gestión de información** para preparar el examen oficial de la primera evaluación.
 
 > [!IMPORTANT]
