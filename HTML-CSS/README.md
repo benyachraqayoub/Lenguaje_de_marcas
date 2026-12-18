@@ -54,25 +54,25 @@ Enunciados y soluciones organizados por bloques de contenidos:
 
 ### Formularios
 
-| Ejercicio | Enunciado |
-|---|---|
-| 3. Formularios básicos | [📄 Ver PDF](./ejercicios/FORMULARIOS/EJERCICIO_3.pdf) |
-| 4. Campos y controles de formulario | [📄 Ver PDF](./ejercicios/FORMULARIOS/EJERCICIO_4.pdf) |
-| 5. Formularios completos | [📄 Ver PDF](./ejercicios/FORMULARIOS/EJERCICIO_5.pdf) |
+| Ejercicio | Enunciado | Soluciones |
+|---|---|---|
+| 3. Inscripción a un curso | [📄 Ver PDF](./ejercicios/FORMULARIOS/EJERCICIO_3.pdf) | [✅ Ver soluciones](./ejercicios/FORMULARIOS/SOLUCIONES.md) |
+| 4. Formulario de perfil profesional | [📄 Ver PDF](./ejercicios/FORMULARIOS/EJERCICIO_4.pdf) | [✅ Ver soluciones](./ejercicios/FORMULARIOS/SOLUCIONES.md) |
+| 5. Formulario profesional de candidatura | [📄 Ver PDF](./ejercicios/FORMULARIOS/EJERCICIO_5.pdf) | [✅ Ver soluciones](./ejercicios/FORMULARIOS/SOLUCIONES.md) |
 
 ### Listas
 
-| Ejercicio | Enunciado |
-|---|---|
-| 4. Listas estructuradas | [📄 Ver PDF](./ejercicios/LISTAS/EJERCICIO_4.pdf) |
-| 5. Listas avanzadas | [📄 Ver PDF](./ejercicios/LISTAS/EJERCICIO_5.pdf) |
+| Ejercicio | Enunciado | Soluciones |
+|---|---|---|
+| 4. Menú de navegación de CodeFactory | [📄 Ver PDF](./ejercicios/LISTAS/EJERCICIO_4.pdf) | [✅ Ver soluciones](./ejercicios/LISTAS/SOLUCIONES.md) |
+| 5. Documentación técnica de una API | [📄 Ver PDF](./ejercicios/LISTAS/EJERCICIO_5.pdf) | [✅ Ver soluciones](./ejercicios/LISTAS/SOLUCIONES.md) |
 
 ### Tablas
 
-| Ejercicio | Enunciado |
-|---|---|
-| 4. Tablas estructuradas | [📄 Ver PDF](./ejercicios/TABLAS/EJERCICIO_4.pdf) |
-| 5. Tablas avanzadas | [📄 Ver PDF](./ejercicios/TABLAS/EJERCICIO_5.pdf) |
+| Ejercicio | Enunciado | Soluciones |
+|---|---|---|
+| 4. Horario de un equipo | [📄 Ver PDF](./ejercicios/TABLAS/EJERCICIO_4.pdf) | [✅ Ver soluciones](./ejercicios/TABLAS/SOLUCIONES.md) |
+| 5. Informe de rendimiento de una aplicación | [📄 Ver PDF](./ejercicios/TABLAS/EJERCICIO_5.pdf) | [✅ Ver soluciones](./ejercicios/TABLAS/SOLUCIONES.md) |
 
 ### Proyecto integrador
 
