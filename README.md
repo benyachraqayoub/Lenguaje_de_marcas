@@ -9,7 +9,7 @@ Repositorio dedicado a recopilar todos los apuntes, prácticas y exámenes del m
 Haga clic en cualquiera de las secciones para acceder a los ejercicios correspondientes:
 
 * [📂 Control de versiones](./CONTROL_DE_VERSIONES/README.md) — Guía de configuración y uso del control de versiones.
-* [📂 HTML & CSS](./HTML-CSS/README.md) — Teoría de HTML y prácticas organizadas por conceptos básicos, HTML semántico e imágenes y multimedia.
+* [📂 HTML & CSS](./HTML-CSS/README.md) — Teoría y prácticas sobre HTML, HTML semántico, imágenes y multimedia, formularios, listas y tablas.
 * [📂 XML](./XML/README.md) — Sintaxis estricta, validaciones XSD y almacenamiento lógico de datos.
 * [📂 JSON](./JSON/README.md) — Estructuras modernas de objetos de datos utilizadas en aplicaciones web actuales.
 * [📂 Repaso del examen — 1.ª evaluación](./Repaso%20del%20examen%201%C2%AA%20EVA/) — Cuatro simulacros interactivos.
